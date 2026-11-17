@@ -13,6 +13,10 @@ typedef struct {
 	float z;
 } Vector3_t;
 
+Vector3_t vector3_rotate_x(Vector3_t v, float angle);
+Vector3_t vector3_rotate_y(Vector3_t v, float angle);
+Vector3_t vector3_rotate_z(Vector3_t v, float angle);
+
 //Add function to manipulate vectors
 
 

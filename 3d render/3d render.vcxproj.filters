@@ -21,6 +21,12 @@
     <ClInclude Include="vector.h">
       <Filter>头文件</Filter>
     </ClInclude>
+    <ClInclude Include="mesh.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
+    <ClInclude Include="triangle.h">
+      <Filter>头文件</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.c">
@@ -30,6 +36,12 @@
       <Filter>源文件</Filter>
     </ClCompile>
     <ClCompile Include="vector.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="mesh.c">
+      <Filter>源文件</Filter>
+    </ClCompile>
+    <ClCompile Include="triangle.c">
       <Filter>源文件</Filter>
     </ClCompile>
   </ItemGroup>
