@@ -13,3 +13,5 @@ typedef struct {
 	Vector2_t points[3];
 } triangle_t;
 #endif // !TRIANGLE.H
+
+

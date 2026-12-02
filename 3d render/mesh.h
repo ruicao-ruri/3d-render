@@ -6,10 +6,10 @@
 
 #define M_MESH_VERTICES 8
 
-Vector3_t mesh_vertices[M_MESH_VERTICES];
+extern Vector3_t mesh_vertices[M_MESH_VERTICES];
 
 #define M_MESH_FACES (6*2)             
-face_t mesh_faces[M_MESH_FACES];
+extern face_t mesh_faces[M_MESH_FACES];
 
 
 

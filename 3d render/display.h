@@ -18,7 +18,9 @@ extern int window_height;
 
 bool init_window();
 
-void swap(int* a, int* b);
+void swap_int(int* a, int* b);
+void swap_float(float* a, float* b);
+
 void draw_grid();
 void draw_rect(int posx, int posy, int rect_width, int rect_height, uint32_t color);
 void draw_pixel(int x, int y, uint32_t color);

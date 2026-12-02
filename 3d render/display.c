@@ -54,7 +54,11 @@ void swap(int* a, int* b) {
 	*a = *b;
 	*b = s;
 }
-
+void swap_float(float* a, float* b) {
+	float s = *a;
+	*a = *b;
+	*b = s;
+}
 
 
 

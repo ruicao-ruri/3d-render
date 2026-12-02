@@ -29,6 +29,20 @@ Vector3_t vector3_rotate_z(Vector3_t v, float angle)
 	return rotated_vector;
 	}
 
+float vector3_dot_vector3(Vector3_t v1, Vector3_t v2) {
+	
+	return  v1.x * v2.x + v1.y * v2.y + v1.z * v2.z;
+}
+float cross(Vector2_t a, Vector2_t b) {
+	return a.x * b.y - a.y * b.x;
+}
+Vector3_t Vector3_cross(Vector3_t a, Vector3_t b) {
+	return (Vector3_t) {
+			a.y* b.z - a.z * b.y,   // x
+			a.z* b.x - a.x * b.z,   // y
+			a.x* b.y - a.y * b.x    // z
+	};
+}
 // Function to add two 2D vectors and 3D vectors
 
 
